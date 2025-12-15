@@ -61,10 +61,9 @@ import "./App.css";
 import "../node_modules/bootstrap/dist/css/bootstrap.min.css";
 import TodoItems from "./component/TodoItems";
 import AddTodo from "./component/AddTodo";
-import React from "react";
 import { TodoProvider } from "./store/Todo-items";
 import WelcomeMessage from "./component/WelcomeMessage";
-import { Box } from "./component/Box";
+
 function App() {
   return (
     <TodoProvider>
@@ -74,7 +73,6 @@ function App() {
         <AddTodo />
         <TodoItems />
       </div>
-      <Box></Box>
     </TodoProvider>
   );
 }
